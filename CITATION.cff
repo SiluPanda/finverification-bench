@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "Please cite the FinVerBench preprint; this repository's historical artifacts do not yet fully reproduce the published version."
+title: "FinVerBench research artifacts"
+type: software
+authors:
+  - family-names: "Panda"
+    given-names: "Silu"
+repository-code: "https://github.com/SiluPanda/finverification-bench"
+preferred-citation:
+  type: article
+  title: "FinVerBench: Benchmark Validity and Calibration in Large Language Model Financial Statement Verification"
+  authors:
+    - family-names: "Panda"
+      given-names: "Silu"
+  year: 2026
+  date-published: "2026-05-28"
+  doi: "10.48550/arXiv.2605.29586"
+  url: "https://arxiv.org/abs/2605.29586"
+  journal: "arXiv (preprint)"

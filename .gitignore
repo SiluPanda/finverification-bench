@@ -31,3 +31,6 @@ paper/*.synctex.gz
 paper/*.fdb_latexmk
 paper/*.fls
 paper/*.toc
+
+# Offline audit outputs (reproducible from archived inputs)
+audit-output/

@@ -1,0 +1,6 @@
+{
+  "results/claude_cot_results.json": [
+    "Blinded evaluation is unverified. The historical claude_direct_eval.py prepare() path writes ground_truth and label-bearing instance IDs into batch files intended for Claude Code agents, and analyze() writes this exact result filename. This establishes a label-exposed preparation path, not proof that any particular response consulted labels. Recover actual evaluator prompts, visible files, tool logs and isolation configuration before interpreting the archived perfect diagnostic counts as model capability.",
+    "The result file has no per-row parse_method or complete raw-response record. Its original McDonald's clean ID requires an explicit reviewed Unicode/punctuation alias for comparison with benchmark.json."
+  ]
+}
